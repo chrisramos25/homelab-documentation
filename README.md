@@ -22,7 +22,7 @@ Self-hosted homelab running on a **Lenovo ThinkCentre M910q** with **Proxmox VE*
 
 | Service | Host / Location | Role |
 | --- | --- | --- |
-| **GL.iNet GL-SFT1200 (Opal)** | Rack Top / Router | Dedicated lab subnet (`192.168.8.0/24`), DHCP, Wi-Fi |
+| **GL.iNet GL-SFT1200 (Opal)** | Rack Top / Router | Dedicated lab subnet (`192.168.x/24`), DHCP, Wi-Fi |
 | **AdGuard Home** | Proxmox LXC (`101`) | DNS ad-blocking & filtering |
 | **Tailscale** | Node / VM | Remote mesh VPN access |
 | **Docker** | `debianvm` (VM `102`) | Container runtime |
