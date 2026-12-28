@@ -34,6 +34,3 @@ Self-hosted homelab running on a **Lenovo ThinkCentre M910q** with **Proxmox VE*
 | **Uptime Kuma** | Proxmox LXC (`103`) | Service uptime monitoring & `ntfy` alerts |
 | **Rock64 Kiosk** | SBC (`192.168.8.x`) | Armbian + Xfce + Falkon driving the 2U display |
 
-## Security Note
-
-No API tokens, `.env` secrets, private keys, router serials/MACs, or CA certificates are committed to this repository.
