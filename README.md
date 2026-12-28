@@ -22,7 +22,7 @@ Self-hosted homelab running on a Lenovo ThinkCentre M910q with Proxmox VE, house
 
 | Service | Host / Location | Role |
 | :--- | :--- | :--- |
-| **GL.iNet GL-SFT1200 (Opal)** | Rack Top / Router | Dedicated lab subnet (`192.168.8.0/24`), DHCP, Wi-Fi |
+| **GL.iNet GL-SFT1200 (Opal)** | Rack Top / Router | Dedicated lab subnet (`192.168.x/24`), DHCP, Wi-Fi |
 | **AdGuard Home** | Proxmox LXC (`101`) | DNS ad-blocking & filtering |
 | **Tailscale** | Node / VM | Remote mesh VPN access |
 | **Docker** | `debianvm` (VM `102`) | Container runtime |
@@ -30,7 +30,7 @@ Self-hosted homelab running on a Lenovo ThinkCentre M910q with Proxmox VE, house
 | **Immich** | Dockge (`debianvm`) | Self-hosted photo & video backup |
 | **NetAlertX** | Dockge (`debianvm`) | Network device discovery & alerts |
 | **Homarr** | Proxmox LXC (`106`) | Main dashboard & dedicated rack display board |
-| **Glances** | Proxmox Host (`192.168.8.10`) | Live CPU, RAM, disk, and temp metrics |
+| **Glances** | Proxmox Host (`192.168.x`) | Live CPU, RAM, disk, and temp metrics |
 | **Uptime Kuma** | Proxmox LXC (`103`) | Service uptime monitoring & alerts |
 
 ## Security Note
